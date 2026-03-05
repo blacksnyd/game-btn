@@ -7,7 +7,7 @@ startBtn.addEventListener("click", () => {
   gameDiv.classList.remove("d-none");
   startBtn.classList.add("d-none");
 
-  const winnerIndex = Math.floor(Math.random() * buttons.length);
+  const winnerIndex = Math.floor(Math.random() * buttons.length) + 1;
   const winner = buttons[winnerIndex];
 
   buttons.forEach(button => {
